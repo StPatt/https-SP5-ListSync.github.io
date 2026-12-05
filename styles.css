@@ -1,0 +1,30 @@
+@import url("https://fonts.googleapis.com/css?family=Cascadia Code");
+
+body{
+    font-family: "Cascadia Code", monospace;
+}
+
+.video-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.video-container iframe {
+    aspect-ratio: 16 / 9;
+    border: none;
+}
+
+.pdf-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 40px;
+}
+
+.pdf-container iframe {
+    width: 85%;
+    max-width: 1000px;
+    height: 750px;
+    border: none;
+}
